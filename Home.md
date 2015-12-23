@@ -1,0 +1,2 @@
+hello welcome to concept builder.
+Techstars exists to support the world’s most promising entrepreneurs throughout their lifelong journey. Techstars provides access to over 5,000 founders, mentors investors, and corporate partners, allowing entrepreneurs to accelerate the pace of innovation and
